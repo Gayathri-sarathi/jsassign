@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRADE CALCULATOR</title>
+    <style>
+    body{
+    background-color: rgb(234, 255, 127);
+    }
+</style>
+</head>
+
+<body>
+    
+    <script>
+        document.write("<h1 style='color:red; text-align:center'>STUDENT REPORT CARD</h1>");
+       document.write("<h2 style='color:darkblue; text-align:center'>Student Name:Gayathri</h2>");
+        var t=parseInt(prompt("Enter the marks:"));
+        var e=parseInt(prompt("Enter the  marks:"));
+        var m=parseInt(prompt("Enter the marks:"));
+        var s=parseInt(prompt("Enter the marks:"));
+        var ss=parseInt(prompt("Enter the marks:"));
+       
+        document.write("<h2 style='color:darkblue; text-align:center'>Enter the Tamil mark:="+t+"<br><br>")
+        document.write("Enter the English mark:"+e+"<br><br>")
+        document.write("Enter the Math mark:"+m+"<br><br>")
+        document.write("Enter the science:"+s+"<br><br>")
+        document.write("Enter the social science:"+ss+"<br><br>")
+         var marks=t+e+m+s+ss;
+        document.write("The Total Marks:="+marks+"<br><br>")
+        var avg=marks/5;
+        document.write("The Average is:="+avg+"<br><br>");
+        if(avg>=90)
+        {
+        document.write("<br> Your Grade is A+");
+        }
+        else if((avg>=89) && (avg>=80))
+        {
+        document.write("Your Grade is A")
+        }
+        else if((avg>=79) && (avg>=70))
+        {
+        document.write("Your Grade is B")
+        }
+        else if((avg>=69) && (avg>=60))
+        {
+        document.write("Your Grade is C")
+        }
+        else if((avg>=59) && (avg>=50))
+        {
+        document.write("Your Grade is D")
+        }
+        else{
+            document.write("Fail")
+        }
+    </script>
+
+</body>
+</html>
